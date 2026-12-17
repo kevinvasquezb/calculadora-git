@@ -22,3 +22,8 @@ function dividir(a, b) {
 function potencia(a, b) {
     return Math.pow(a, b);
 }
+
+function potencia(a, b) {
+    return Math.pow(a, b);
+}
+
